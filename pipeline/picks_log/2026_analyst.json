@@ -225,6 +225,30 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-11-28T16:34:15.722026+00:00"
+  },
+  {
+   "week": 12,
+   "away": "LV",
+   "home": "CLE",
+   "kickoff": "2026-11-29T20:20:00-05:00",
+   "spread_home": -6.0,
+   "pick": "LV",
+   "confidence": 2,
+   "reason": "The line moved from 4.5 to 6, which already prices in Raiders injuries. Six points is a lot in a low-total game, and our form model makes Cleveland only about a 1-point favorite.",
+   "flags": [
+    "key_injuries",
+    "rest_or_travel",
+    "line_moved"
+   ],
+   "sources": [
+    "https://www.raiders.com/news/raiders-browns-week-12-injury-report",
+    "https://sports.yahoo.com/nfl/articles/browns-raiders-week-12-injuries-134828380.html",
+    "https://sports.yahoo.com/nfl/articles/raiders-week-12-injury-report-234710272.html",
+    "https://sports.yahoo.com/nfl/articles/browns-raiders-injuries-few-2-132439206.html",
+    "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-11-29T11:54:41.067658+00:00"
   }
  ]
 }
