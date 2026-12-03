@@ -273,6 +273,30 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-11-30T13:35:41.420801+00:00"
+  },
+  {
+   "week": 13,
+   "away": "KC",
+   "home": "LA",
+   "kickoff": "2026-12-03T20:15:00-05:00",
+   "spread_home": 1.5,
+   "pick": "LA",
+   "confidence": 2,
+   "reason": "Chiefs lose right guard Trey Smith and right tackle Jaylon Moore against an elite Rams pass rush; the Rams are home, healthier up front and have won five straight.",
+   "flags": [
+    "key_injuries",
+    "line_moved",
+    "public_side"
+   ],
+   "sources": [
+    "https://www.si.com/nfl/rams/onsi/rams-wee-13-injury-report-steve-avila-tyler-higbee-status-chiefs",
+    "https://sports.yahoo.com/nfl/articles/rams-final-injury-decisions-2-220034018.html",
+    "https://sicscore.com/news/2026-nfl-week-13-thursday-night-football-injury-preview-chiefs-rams",
+    "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/",
+    "https://www.turfshowtimes.com/los-angeles-rams-injuries/156464/rams-chiefs-injury-report-patrick-mahomes"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-03T02:12:05.587564+00:00"
   }
  ]
 }
