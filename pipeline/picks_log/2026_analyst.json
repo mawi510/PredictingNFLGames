@@ -297,6 +297,310 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-03T02:12:05.587564+00:00"
+  },
+  {
+   "week": 13,
+   "away": "DET",
+   "home": "ATL",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "spread_home": 6.5,
+   "pick": "DET",
+   "confidence": 1,
+   "reason": "Penix is questionable with a back injury and Dalton may start, while Detroit has 10 days' rest. Our model favors DET by 10, but the line already moved and Detroit's defense is banged up.",
+   "flags": [
+    "qb_out",
+    "key_injuries",
+    "rest_or_travel",
+    "line_moved",
+    "public_side"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/lions-falcons-week-13-injury-211137511.html",
+    "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html",
+    "https://sports.yahoo.com/nfl/articles/lions-falcons-week-13-injury-203510092.html",
+    "https://sports.yahoo.com/nfl/articles/detroit-lions-encouraging-injury-news-033528606.html",
+    "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:51:17.164292+00:00"
+  },
+  {
+   "week": 13,
+   "away": "JAX",
+   "home": "CHI",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "spread_home": -3.0,
+   "pick": "JAX",
+   "confidence": 2,
+   "reason": "Bears are without TE Loveland and RT Wright was downgraded Friday; rain and wind should keep scoring low, so +3 holds value. Model also leans Jacksonville.",
+   "flags": [
+    "key_injuries",
+    "weather",
+    "rest_or_travel",
+    "key_number",
+    "line_moved"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/bears-final-injury-report-game-192934140.html",
+    "https://sports.yahoo.com/nfl/articles/jagaurs-week-13-injury-report-165902505.html",
+    "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-week-13-142016255.html",
+    "https://sports.yahoo.com/nfl/articles/bears-week-13-wednesday-injury-222500012.html",
+    "https://sports.yahoo.com/nfl/articles/bears-week-13-final-injury-203101725.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:51:48.722888+00:00"
+  },
+  {
+   "week": 13,
+   "away": "CIN",
+   "home": "CLE",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "spread_home": 7.0,
+   "pick": "CLE",
+   "confidence": 2,
+   "reason": "Heavy rain and strong wind should keep scoring down (total near 42), and a touchdown is a lot for a hobbled Burrow to cover in a divisional road game, even with Sanders starting.",
+   "flags": [
+    "qb_out",
+    "weather",
+    "key_number",
+    "line_moved",
+    "public_side",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/browns-week-13-injury-report-023946753.html",
+    "https://sports.yahoo.com/nfl/articles/browns-bengals-injuries-lot-track-144725591.html",
+    "https://sports.yahoo.com/nfl/articles/browns-vs-bengals-week-13-174816439.html",
+    "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals",
+    "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:52:13.994227+00:00"
+  },
+  {
+   "week": 13,
+   "away": "GB",
+   "home": "NO",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "spread_home": 6.0,
+   "pick": "NO",
+   "confidence": 1,
+   "reason": "The market already prices in Rattler starting. Green Bay's offense is sputtering and turnover-prone without Kraft, and six points matter more with a 43.5 total.",
+   "flags": [
+    "qb_out",
+    "key_injuries",
+    "rest_or_travel",
+    "line_moved",
+    "public_side"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/breaking-down-packers-final-injury-214056561.html",
+    "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-friday",
+    "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
+    "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-thursday",
+    "https://sports.yahoo.com/nfl/articles/packers-injured-defender-makes-week-215652214.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:52:50.589301+00:00"
+  },
+  {
+   "week": 13,
+   "away": "SF",
+   "home": "NYG",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "spread_home": 7.5,
+   "pick": "NYG",
+   "confidence": 2,
+   "reason": "The line moved past 7 to 7.5 once Purdy was confirmed. A 7-3-1 home team getting the hook beats our 6.1-point model number, though Giants injuries hold confidence down.",
+   "flags": [
+    "key_number",
+    "line_moved",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/general/articles/49ers-week-13-injury-report-161809643.html",
+    "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
+    "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
+    "https://www.giants.com/news/week-13-tracker-latest-news-notes-roster-moves-san-francisco-49ers-brock-purdy-mac-jones",
+    "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-malik-nabers-heel-brock-purdy-ankle-questionable-justin-herbert-concussion-clears-protocol-174242783.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:53:13.311371+00:00"
+  },
+  {
+   "week": 13,
+   "away": "LAC",
+   "home": "TB",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "spread_home": -6.0,
+   "pick": "LAC",
+   "confidence": 2,
+   "reason": "Herbert is cleared to return, and 6 points is a lot in a 41.5-total game between two struggling teams; Tampa is without Winfield and coming off a Monday game.",
+   "flags": [
+    "key_injuries",
+    "line_moved",
+    "public_side",
+    "rest_or_travel"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/chargers-week-13-injury-report-003348926.html",
+    "https://sports.yahoo.com/nfl/articles/buccaneers-vs-chargers-final-injury-023205987.html",
+    "https://sports.yahoo.com/nfl/articles/buccaneers-vs-chargers-week-13-235524624.html",
+    "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026",
+    "https://www.buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:53:41.018062+00:00"
+  },
+  {
+   "week": 13,
+   "away": "WAS",
+   "home": "TEN",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "spread_home": 3.5,
+   "pick": "TEN",
+   "confidence": 2,
+   "reason": "Line fell from 5.5 to 3.5, so the market is moving toward Tennessee. Washington's receiver corps is thin, and the hook means a 3-point Washington win still covers.",
+   "flags": [
+    "line_moved",
+    "key_number",
+    "key_injuries",
+    "weather"
+   ],
+   "sources": [
+    "https://www.si.com/nfl/commanders/onsi/commanders-titans-wednesday-injury-report-week-13",
+    "https://www.commanders.com/news/commanders-vs-titans-week-13-injury-report-2026",
+    "https://sports.yahoo.com/nfl/articles/commanders-titans-final-injury-report-222256006.html",
+    "https://www.tennesseetitans.com/news/week-13-injury-report-titans-vs-commanders",
+    "https://sports.yahoo.com/nfl/articles/commanders-vs-titans-friday-injury-183536948.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:54:14.166273+00:00"
+  },
+  {
+   "week": 13,
+   "away": "PHI",
+   "home": "ARI",
+   "kickoff": "2026-12-06T16:05:00-05:00",
+   "spread_home": 3.5,
+   "pick": "PHI",
+   "confidence": 1,
+   "reason": "Arizona starts fifth-string QB Slovis, Philadelphia has extra rest, and Arizona's starting QB being out was known before the line dropped. Laying 3.5 in a low-total game is fair.",
+   "flags": [
+    "qb_out",
+    "rest_or_travel",
+    "line_moved",
+    "key_number",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/eagles-week-13-injury-report-042504358.html",
+    "https://www.si.com/nfl/eagles/onsi/eagles-week-13-injury-report-breaking-down-who-s-hurt-who-must-step-up-cardinals-01m91ddenxmc",
+    "https://www.phillyvoice.com/eagles-cardinals-week-13-injury-report-analysis-2026/",
+    "https://www.philadelphiaeagles.com/news/eagles-at-cardinals-injury-report-2026-week-13",
+    "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/192517/eagles-cardinals-final-injury-report-devonta-smith-questionable"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:54:43.791395+00:00"
+  },
+  {
+   "week": 13,
+   "away": "MIA",
+   "home": "DEN",
+   "kickoff": "2026-12-06T16:05:00-05:00",
+   "spread_home": -17.5,
+   "pick": "MIA",
+   "confidence": 2,
+   "reason": "The line jumped 8 points from 9.5 to 17.5 while the total fell to 36.5. Laying 17.5 in a low-scoring, weather-affected game is a lot, and Denver's offense just managed 5 points at Pittsburgh.",
+   "flags": [
+    "line_moved",
+    "weather",
+    "key_injuries",
+    "public_side"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/broncos-injury-report-rj-harvey-213948960.html",
+    "https://www.miamidolphins.com/news/injury-report-week-13-dolphins-at-broncos",
+    "https://sports.yahoo.com/nfl/articles/broncos-vs-dolphins-practice-participation-232006155.html",
+    "https://sports.yahoo.com/nfl/articles/game-time-fast-facts-odds-120000285.html",
+    "https://sports.yahoo.com/nfl/articles/greg-dulcich-off-injury-report-230332517.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:55:17.321523+00:00"
+  },
+  {
+   "week": 13,
+   "away": "CAR",
+   "home": "MIN",
+   "kickoff": "2026-12-06T16:25:00-05:00",
+   "spread_home": -7.0,
+   "pick": "CAR",
+   "confidence": 1,
+   "reason": "Model sees Minnesota by about 4, and +7 is a key number. Minnesota is missing Cashman and Rodgers, but Carolina's tackles are questionable and the line rose from 6.5.",
+   "flags": [
+    "key_injuries",
+    "key_number",
+    "line_moved"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/vikings-week-13-injury-report-044747108.html",
+    "https://sports.yahoo.com/nfl/articles/panthers-week-13-injury-report-173456311.html",
+    "https://sports.yahoo.com/nfl/articles/week-13-injury-report-vikings-012436207.html",
+    "https://sports.yahoo.com/nfl/articles/vikings-week-13-injury-report-151140454.html",
+    "https://www.si.com/nfl/vikings/onsi/vikings-final-week-13-injury-report-double-edged-sword-panthers-clash-01m9141f3nv1"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:57:18.541030+00:00"
+  },
+  {
+   "week": 13,
+   "away": "BUF",
+   "home": "NE",
+   "kickoff": "2026-12-06T16:25:00-05:00",
+   "spread_home": 8.5,
+   "pick": "NE",
+   "confidence": 2,
+   "reason": "Maye's absence is already priced in. Buffalo's offense is turnover-prone, money has pushed the line from 10.5 to 8.5, and 8.5 points in a divisional game sits above our 7.1 projection.",
+   "flags": [
+    "qb_out",
+    "key_injuries",
+    "line_moved",
+    "public_side"
+   ],
+   "sources": [
+    "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report",
+    "https://sports.yahoo.com/nfl/articles/bills-offense-catches-break-patriots-200345051.html",
+    "https://sports.yahoo.com/nfl/articles/patriots-week-13-injury-report-110005258.html",
+    "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
+    "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-patriots-week-13"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:57:49.912816+00:00"
+  },
+  {
+   "week": 13,
+   "away": "HOU",
+   "home": "PIT",
+   "kickoff": "2026-12-06T20:20:00-05:00",
+   "spread_home": 2.5,
+   "pick": "PIT",
+   "confidence": 3,
+   "reason": "Rain and gusty wind push the total down to about 37, so 2.5 points matter more. Pittsburgh's elite run defense and extra rest face a Houston team with injured receivers and no Hunter.",
+   "flags": [
+    "weather",
+    "key_injuries",
+    "rest_or_travel",
+    "line_moved"
+   ],
+   "sources": [
+    "https://www.steelers.com/news/week-13-injury-report-texans",
+    "https://sports.yahoo.com/nfl/articles/steelers-vs-texans-week-13-004641214.html",
+    "https://sports.yahoo.com/nfl/articles/2-steelers-ruled-week-13-080516656.html",
+    "https://steelersdepot.com/2026/12/texans-week-13-friday-injury-report-tank-dell-added-with-shoulder-five-ruled-out/",
+    "https://www.si.com/nfl/texans/onsi/texans-injury-report-vs-steelers-5-ruled-out-marvin-harrison-jr-update"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-06T11:58:19.488548+00:00"
   }
  ]
 }
