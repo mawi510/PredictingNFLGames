@@ -601,6 +601,30 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-06T11:58:19.488548+00:00"
+  },
+  {
+   "week": 13,
+   "away": "DAL",
+   "home": "SEA",
+   "kickoff": "2026-12-07T20:15:00-05:00",
+   "spread_home": -6.5,
+   "pick": "DAL",
+   "confidence": 2,
+   "reason": "Dallas's strong passing offense, extra rest and a high total give them a good shot at a backdoor cover, and Seattle is missing RT Lucas, DT Reed and RB Price. Model makes it SEA by 3.2.",
+   "flags": [
+    "key_injuries",
+    "rest_or_travel",
+    "key_number"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/seahawks-rb-injury-news-lands-220538864.html",
+    "https://sports.yahoo.com/nfl/articles/cowboys-ruled-5-players-monday-143453882.html",
+    "https://sports.yahoo.com/nfl/articles/final-cowboys-injury-report-tyler-004938929.html",
+    "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+    "https://www.dallasnews.com/sports/cowboys/article/cowboys-seahawks-final-injury-report-tyler-booker-22566730.php"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-07T13:19:01.633898+00:00"
   }
  ]
 }
