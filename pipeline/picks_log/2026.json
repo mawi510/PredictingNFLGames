@@ -1606,6 +1606,171 @@
    "p_pick": 0.5016,
    "model_version": "margin-v3.2026.11",
    "logged_at": "2026-12-03T15:40:11.844581+00:00"
+  },
+  {
+   "week": 14,
+   "away": "TB",
+   "home": "BAL",
+   "spread_home": -2.5,
+   "margin_home": 1.45,
+   "pick": "TB",
+   "p_pick": 0.5062,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "NO",
+   "home": "CAR",
+   "spread_home": -5.5,
+   "margin_home": 2.7,
+   "pick": "NO",
+   "p_pick": 0.5164,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "KC",
+   "home": "CIN",
+   "spread_home": 2.5,
+   "margin_home": -0.32,
+   "pick": "CIN",
+   "p_pick": 0.5127,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "ATL",
+   "home": "CLE",
+   "spread_home": -3.0,
+   "margin_home": 7.77,
+   "pick": "CLE",
+   "p_pick": 0.5279,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "TEN",
+   "home": "DET",
+   "spread_home": -9.5,
+   "margin_home": 11.35,
+   "pick": "DET",
+   "p_pick": 0.5108,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "BUF",
+   "home": "GB",
+   "spread_home": 2.5,
+   "margin_home": -5.5,
+   "pick": "BUF",
+   "p_pick": 0.5175,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "PIT",
+   "home": "JAX",
+   "spread_home": -6.5,
+   "margin_home": 2.82,
+   "pick": "PIT",
+   "p_pick": 0.5215,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "LAC",
+   "home": "LV",
+   "spread_home": -3.0,
+   "margin_home": -1.42,
+   "pick": "LAC",
+   "p_pick": 0.5258,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "CHI",
+   "home": "MIA",
+   "spread_home": 15.5,
+   "margin_home": -10.94,
+   "pick": "MIA",
+   "p_pick": 0.5266,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "MIN",
+   "home": "NE",
+   "spread_home": 4.5,
+   "margin_home": -3.78,
+   "pick": "NE",
+   "p_pick": 0.5042,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "DEN",
+   "home": "NYJ",
+   "spread_home": 3.0,
+   "margin_home": -1.31,
+   "pick": "NYJ",
+   "p_pick": 0.5099,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "IND",
+   "home": "PHI",
+   "spread_home": -2.5,
+   "margin_home": 2.54,
+   "pick": "PHI",
+   "p_pick": 0.5003,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "NYG",
+   "home": "SEA",
+   "spread_home": -7.5,
+   "margin_home": 8.32,
+   "pick": "SEA",
+   "p_pick": 0.5048,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "LA",
+   "home": "SF",
+   "spread_home": -5.5,
+   "margin_home": 1.71,
+   "pick": "LA",
+   "p_pick": 0.5221,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 14,
+   "away": "HOU",
+   "home": "WAS",
+   "spread_home": 3.0,
+   "margin_home": -0.12,
+   "pick": "WAS",
+   "p_pick": 0.5168,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-10T03:58:07.296921+00:00"
   }
  ]
 }
