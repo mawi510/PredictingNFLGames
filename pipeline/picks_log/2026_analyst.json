@@ -625,6 +625,31 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-07T13:19:01.633898+00:00"
+  },
+  {
+   "week": 14,
+   "away": "MIN",
+   "home": "NE",
+   "kickoff": "2026-12-10T20:15:00-05:00",
+   "spread_home": 4.5,
+   "pick": "NE",
+   "confidence": 2,
+   "reason": "In a low-total game, 4.5 points has value; Minnesota is missing sack leader Van Ginkel and CB Rodgers, and sharp money has moved the line from 5.5-6.5 toward New England.",
+   "flags": [
+    "qb_out",
+    "key_injuries",
+    "line_moved",
+    "rest_or_travel"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/patriots-injury-report-thursday-night-222010654.html",
+    "https://nesn.com/new-england-patriots/news/patriots-injury-report-thursday-night-football-vikings/5c678085c41a942f18d3e65b",
+    "https://www.startribune.com/minnesota-vikings-new-england-patriots-injury-report-nfl-week-14-andrew-van-ginkel-blake-cashman/601938855",
+    "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings",
+    "https://sports.yahoo.com/nfl/articles/patriots-catch-significant-break-facing-115106093.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-10T18:05:47.550359+00:00"
   }
  ]
 }
