@@ -650,6 +650,297 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-10T18:05:47.550359+00:00"
+  },
+  {
+   "week": 14,
+   "away": "TB",
+   "home": "BAL",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": -2.5,
+   "pick": "TB",
+   "confidence": 2,
+   "reason": "Baltimore is 4-8 with Brissett starting for Lamar, who is on IR, and Hendrickson out. Tampa is nearly healthy, so +2.5 has slight value even though the Ravens are off a bye.",
+   "flags": [
+    "key_injuries",
+    "rest_or_travel"
+   ],
+   "sources": [
+    "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-10-week-14",
+    "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-9-week-14-2026",
+    "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/",
+    "https://sports.yahoo.com/nfl/articles/ravens-vs-buccaneers-final-injury-213856950.html",
+    "https://buccaneers.com/news/2026-game-preview-buccaneers-ravens-week-14"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:07:46.600910+00:00"
+  },
+  {
+   "week": 14,
+   "away": "NO",
+   "home": "CAR",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": -5.5,
+   "pick": "NO",
+   "confidence": 2,
+   "reason": "Rattler is already priced in, and a 5.5 spread is too many points for a .500 Carolina team missing edge rusher Jones that sharps moved down from 6.5.",
+   "flags": [
+    "qb_out",
+    "key_injuries",
+    "line_moved"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/panthers-injury-report-transactions-week-220000816.html",
+    "https://www.panthers.com/news/week-14-friday-injury-report-pat-jones-out-for-saints-game",
+    "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+    "https://www.panthers.com/news/week-14-wednesday-injury-report-three-held-out-of-walk-through",
+    "https://www.audacy.com/wwl/local-sports/saints/saints-week-14-injury-report"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:08:12.265595+00:00"
+  },
+  {
+   "week": 14,
+   "away": "KC",
+   "home": "CIN",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": 2.5,
+   "pick": "KC",
+   "confidence": 2,
+   "reason": "KC has a rest edge coming off a mini-bye, Mahomes practiced fully, and Cincinnati's weak run game and pressure allowed suit KC; -2.5 stays under the key number 3.",
+   "flags": [
+    "rest_or_travel",
+    "key_number"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/chiefs-bengals-week-14-final-203000610.html",
+    "https://sports.yahoo.com/nfl/articles/chiefs-bengals-week-14-wednesday-214500654.html",
+    "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218859/chiefs-bengals-week-14-wednesday-injury-report-higgins-burrow-limited",
+    "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218925/chiefs-bengals-week-14-thursday-injury-report-jaylon-moore-upgraded",
+    "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:08:39.633299+00:00"
+  },
+  {
+   "week": 14,
+   "away": "ATL",
+   "home": "CLE",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": -3.0,
+   "pick": "CLE",
+   "confidence": 2,
+   "reason": "Atlanta starts Andy Dalton with Penix out, likely loses Pitts and CB Bowman, and has lost five straight; Cleveland's defense and home form outweigh losing Judkins.",
+   "flags": [
+    "qb_out",
+    "key_injuries",
+    "line_moved",
+    "key_number"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/falcons-vs-browns-injury-report-023028299.html",
+    "https://sports.yahoo.com/nfl/articles/cleveland-browns-atlanta-falcons-injury-231018669.html",
+    "https://www.thefalcoholic.com/atlanta-falcons-injuries/99348/falcons-vs-browns-injury-report-billy-bowman-jr-two-others-ruled-out",
+    "https://sports.yahoo.com/nfl/articles/browns-falcons-1st-injury-report-233200651.html",
+    "https://sports.yahoo.com/nfl/articles/browns-vs-falcons-could-see-124609340.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:09:08.915531+00:00"
+  },
+  {
+   "week": 14,
+   "away": "TEN",
+   "home": "DET",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": -10.0,
+   "pick": "TEN",
+   "confidence": 1,
+   "reason": "Detroit lost Penei Sewell (MCL) and Gibbs is questionable, which erases the model's small edge; the line has moved up to 10, so I take the points.",
+   "flags": [
+    "key_injuries",
+    "line_moved"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/lions-titans-week-14-injury-211022141.html",
+    "https://www.prideofdetroit.com/detroit-lions-injuries/184501/lions-titans-week-14-injury-report-jahmyr-gibbs-misses-2nd-practice",
+    "https://sports.yahoo.com/nfl/articles/lions-titans-week-14-injury-205327111.html",
+    "https://www.tennesseetitans.com/news/week-14-injury-report-titans-at-lions",
+    "https://www.prideofdetroit.com/detroit-lions-news/184251/lions-titans-week-14-injury-report-jahmyr-gibbs-doesnt-practice-derrick-moore-returns"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:09:42.413202+00:00"
+  },
+  {
+   "week": 14,
+   "away": "CHI",
+   "home": "MIA",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": 15.5,
+   "pick": "MIA",
+   "confidence": 2,
+   "reason": "15.5 points is a lot with a 40.5 total, Chicago may be looking ahead to a short-week game against Buffalo, and Willis could return. The model also leans Miami.",
+   "flags": [
+    "line_moved",
+    "rest_or_travel",
+    "public_side",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/bears-week-14-final-injury-200801456.html",
+    "https://athlonsports.com/nfl/bears-week-14-thursday-injury-report-updated-report-and-analysis-ahead-of-game-at-dolphins",
+    "https://sports.yahoo.com/nfl/articles/bears-vs-dolphins-week-14-222923769.html",
+    "https://www.miamidolphins.com/news/injury-report-week-14-dolphins-vs-bears",
+    "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:10:09.482453+00:00"
+  },
+  {
+   "week": 14,
+   "away": "DEN",
+   "home": "NYJ",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": 3.0,
+   "pick": "NYJ",
+   "confidence": 2,
+   "reason": "Jets come off a bye and are healthy at home; the line dropped from 3.5 to 3, often 2.5, and the model's DEN by 1.3 makes +3 the value side.",
+   "flags": [
+    "rest_or_travel",
+    "key_number",
+    "line_moved"
+   ],
+   "sources": [
+    "https://www.si.com/nfl/broncos/onsi/broncos-jets-injury-report-eyioma-uwazurike-return",
+    "https://www.newyorkjets.com/news/jets-injury-report-week-14-vs-broncos-wednesday-12-09-2026",
+    "https://www.newyorkjets.com/news/jets-injury-report-week-14-vs-broncos-thursday-12-10-2026",
+    "https://www.newyorkjets.com/news/jets-injury-report-week-14-vs-broncos-friday-12-11-2026",
+    "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:10:32.985449+00:00"
+  },
+  {
+   "week": 14,
+   "away": "IND",
+   "home": "PHI",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": -3.0,
+   "pick": "IND",
+   "confidence": 2,
+   "reason": "Rested Colts off a bye face Eagles missing three cornerbacks, Trotter and Goedert; Taylor/Richardson run game exploits thin linebackers, and +3 covers a likely field-goal finish.",
+   "flags": [
+    "key_injuries",
+    "rest_or_travel",
+    "key_number",
+    "line_moved"
+   ],
+   "sources": [
+    "https://www.phillyvoice.com/eagles-colts-week-14-injury-report-analysis/",
+    "https://sports.yahoo.com/nfl/articles/eagles-down-few-starters-week-114657949.html",
+    "https://northeasttimes.com/2026/12/09/eagles-injury-report-colts-trotter-goedert-woolen-week-14-december-2026/",
+    "https://www.philadelphiaeagles.com/news/colts-vs-eagles-injury-report-2026-nfl-week-14-jeremiah-trotter-jr-riq-woolen-dallas-goedert",
+    "https://www.si.com/nfl/eagles/onsi/eagles-injury-report-week-14-who-s-hurt-who-must-step-up-ruling-out-jeremiah-trotter-jr-more-01m9gw2esevy"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:11:05.571942+00:00"
+  },
+  {
+   "week": 14,
+   "away": "HOU",
+   "home": "WAS",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "spread_home": 3.0,
+   "pick": "WAS",
+   "confidence": 2,
+   "reason": "Houston loses both starting tackles and RB Montgomery; Daniels practiced fully, and getting a full 3 at home in a near pick'em game fits the model.",
+   "flags": [
+    "key_injuries",
+    "key_number",
+    "line_moved"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/commanders-texans-final-injury-report-214038091.html",
+    "https://www.si.com/nfl/commanders/onsi/commanders-texans-wednesday-injury-report-week-14",
+    "https://sports.yahoo.com/nfl/articles/commanders-texans-injury-report-jayden-001018985.html",
+    "https://www.si.com/nfl/commanders/onsi/commanders-texans-final-injury-report-week-14",
+    "https://sports.yahoo.com/nfl/articles/latest-texans-danielle-hunter-tank-004822154.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:11:35.113179+00:00"
+  },
+  {
+   "week": 14,
+   "away": "LAC",
+   "home": "LV",
+   "kickoff": "2026-12-13T16:05:00-05:00",
+   "spread_home": -3.0,
+   "pick": "LAC",
+   "confidence": 2,
+   "reason": "Our model and ESPN's FPI both rate the Chargers about even or better, and sharp money moved the line from 3.5 to 3 against public Raiders support. Taking +3 in a divisional game.",
+   "flags": [
+    "key_number",
+    "line_moved",
+    "public_side",
+    "rest_or_travel",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/raiders-thursday-week-14-injury-230325559.html",
+    "https://www.raiders.com/news/raiders-chargers-week-14-injury-report",
+    "https://sports.yahoo.com/nfl/articles/las-vegas-raiders-final-injury-051232373.html",
+    "https://www.chargers.com/news/raiders-injury-report-xxx",
+    "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:12:05.486593+00:00"
+  },
+  {
+   "week": 14,
+   "away": "NYG",
+   "home": "SEA",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "spread_home": -9.5,
+   "pick": "NYG",
+   "confidence": 2,
+   "reason": "At +9.5 in a 40.5-total game, the Giants get both 7 and 8; Seattle is on a short week with OL/secondary injuries, and the model's 8.3 sits below the number.",
+   "flags": [
+    "key_number",
+    "line_moved",
+    "rest_or_travel",
+    "key_injuries",
+    "qb_out"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/general/articles/giants-week-14-injury-report-152612050.html",
+    "https://sports.yahoo.com/nfl/articles/seahawks-final-week-14-injury-214751268.html",
+    "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks",
+    "https://cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett",
+    "https://www.giants.com/news/week-14-tracker-latest-news-notes-roster-moves-seattle-seahawks"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:12:35.064050+00:00"
+  },
+  {
+   "week": 14,
+   "away": "LA",
+   "home": "SF",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "spread_home": -5.5,
+   "pick": "LA",
+   "confidence": 2,
+   "reason": "Rams get 10 days rest, their original offensive line is back together and Garrett is trending to play; the model sees SF by 1.7, so +5.5 has value.",
+   "flags": [
+    "rest_or_travel",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://www.therams.com/news/rams-injury-report-week-14-2026-at-49ers-myles-garrett-josh-wallace-coleman-shelton",
+    "https://sports.yahoo.com/nfl/articles/rams-injury-report-myles-garrett-233853842.html",
+    "https://sports.yahoo.com/nfl/articles/kyren-williams-off-injury-report-003600818.html",
+    "https://www.si.com/nfl/rams/onsi/rams-injury-report-myles-garrett-expected-to-play-49ers-week-14",
+    "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-12T18:13:00.884269+00:00"
   }
  ]
 }
