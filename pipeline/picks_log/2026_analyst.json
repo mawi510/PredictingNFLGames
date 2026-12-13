@@ -941,6 +941,28 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-12T18:13:00.884269+00:00"
+  },
+  {
+   "week": 14,
+   "away": "BUF",
+   "home": "GB",
+   "kickoff": "2026-12-13T20:20:00-05:00",
+   "spread_home": 2.5,
+   "pick": "BUF",
+   "confidence": 1,
+   "reason": "Model rates the 10-2 Bills about three points better than the line; Rousseau's absence is roughly offset by Green Bay's questionable interior linemen. Near coin flip.",
+   "flags": [
+    "key_injuries"
+   ],
+   "sources": [
+    "https://www.si.com/nfl/bills/onsi/injury-report-week-14-bills-packers-only-three-players-listed-but-key-pass-rusher-added",
+    "https://sports.yahoo.com/nfl/articles/breaking-down-packers-final-injury-205519409.html",
+    "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
+    "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/",
+    "https://sports.yahoo.com/nfl/articles/bills-defense-gets-bad-news-141833431.html"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-13T17:36:03.306587+00:00"
   }
  ]
 }
