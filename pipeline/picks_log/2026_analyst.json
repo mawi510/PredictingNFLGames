@@ -963,6 +963,30 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-13T17:36:03.306587+00:00"
+  },
+  {
+   "week": 14,
+   "away": "PIT",
+   "home": "JAX",
+   "kickoff": "2026-12-14T20:15:00-05:00",
+   "spread_home": -6.0,
+   "pick": "PIT",
+   "confidence": 2,
+   "reason": "Rain and a total down to 37.5 make six points worth a lot; the model has JAX by only 2.8, and JAX is still without WR Parker Washington.",
+   "flags": [
+    "weather",
+    "line_moved",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://www.steelers.com/news/week-14-injury-report-jaguars",
+    "https://sports.yahoo.com/nfl/articles/steelers-rule-3-players-1-121805796.html",
+    "https://steelersdepot.com/2026/12/steelers-week-14-saturday-injury-report-three-players-ruled-out/",
+    "https://sports.yahoo.com/nfl/articles/watch-todays-steelers-vs-jaguars-090532158.html",
+    "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-14T19:09:29.306818+00:00"
   }
  ]
 }
