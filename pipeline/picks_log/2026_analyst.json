@@ -987,6 +987,31 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-14T19:09:29.306818+00:00"
+  },
+  {
+   "week": 15,
+   "away": "SF",
+   "home": "LAC",
+   "kickoff": "2026-12-17T20:15:00-05:00",
+   "spread_home": 10.5,
+   "pick": "LAC",
+   "confidence": 2,
+   "reason": "Double-digit road favorite on a short week right after clinching the division; the line fell from 12.5 despite 80% of bets on SF, and Herbert has revived.",
+   "flags": [
+    "line_moved",
+    "public_side",
+    "rest_or_travel",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/49ers-chargers-final-injury-report-214650249.html",
+    "https://sports.yahoo.com/nfl/articles/49ers-week-15-injury-report-235228603.html",
+    "https://sicscore.com/news/49ers-vs-chargers-injury-preview-nfl-week-15-2026",
+    "https://sports.yahoo.com/nfl/articles/mike-evans-questionable-deommodore-lenoir-215507412.html",
+    "https://www.49erswebzone.com/articles/206241-chargers-injury-report-deommodore-thursday/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-17T09:46:06.405004+00:00"
   }
  ]
 }
