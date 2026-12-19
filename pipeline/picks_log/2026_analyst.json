@@ -1012,6 +1012,55 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-17T09:46:06.405004+00:00"
+  },
+  {
+   "week": 15,
+   "away": "SEA",
+   "home": "PHI",
+   "kickoff": "2026-12-19T17:00:00-05:00",
+   "spread_home": 11.5,
+   "pick": "PHI",
+   "confidence": 1,
+   "reason": "Seattle is clearly better, but the line jumped from 9.5 to 11.5 with a 39.5 total, and Seattle's run-heavy play with a lead makes covering a double-digit spread harder.",
+   "flags": [
+    "line_moved",
+    "public_side",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://www.seahawks.com/schedule/event-calendar/2026-week-15-seahawks-at-philadelphia-eagles-12-19-26",
+    "https://www.seahawks.com/game-day/2026/reg-week15/seahawks-at-eagles/",
+    "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-at-eagles-in-week-15-on-saturday-december-19",
+    "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-bets/",
+    "https://www.covers.com/nfl/seahawks-vs-eagles-prediction-picks-odds-early-leans-week-15-2026"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-19T09:10:38.618743+00:00"
+  },
+  {
+   "week": 15,
+   "away": "CHI",
+   "home": "BUF",
+   "kickoff": "2026-12-19T20:20:00-05:00",
+   "spread_home": -3.0,
+   "pick": "CHI",
+   "confidence": 1,
+   "reason": "Evenly matched 11-2 teams; Buffalo opened -2.5 and Bears +3 carries heavier juice, so the full field goal offers slight value despite public money on Buffalo.",
+   "flags": [
+    "key_number",
+    "line_moved",
+    "public_side",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/bears-vs-bills-injury-report-225703658.html",
+    "https://sports.yahoo.com/nfl/articles/bears-final-injury-report-game-192919816.html",
+    "https://www.windycitygridiron.com/chicago-bears-injuries/130068/bears-vs-bills-injury-report-chicago-has-4-out-austin-booker-questionable-cam-lewis-coby-bryant",
+    "https://sports.yahoo.com/nfl/articles/bears-week-15-final-injury-194704266.html",
+    "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-19T09:11:06.240765+00:00"
   }
  ]
 }
