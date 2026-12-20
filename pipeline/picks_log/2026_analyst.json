@@ -1061,6 +1061,226 @@
    ],
    "model": "claude-opus-5-5",
    "logged_at": "2026-12-19T09:11:06.240765+00:00"
+  },
+  {
+   "week": 15,
+   "away": "CIN",
+   "home": "CAR",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "spread_home": 3.0,
+   "pick": "CAR",
+   "confidence": 1,
+   "reason": "Burrow is playing through a rib injury after limited practices, and Carolina gets a full field goal at home, so the dog side is slightly better.",
+   "flags": [
+    "key_injuries",
+    "key_number"
+   ],
+   "sources": [
+    "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
+    "https://www.panthers.com/news/week-15-friday-injury-report-three-ruled-out-for-bengals-game-pat-jones-devin-lloyd-feleipe-franks",
+    "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+    "https://www.panthers.com/news/week-15-wednesday-injury-report-a-number-of-big-names-held-out-of-practice",
+    "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:19:52.895149+00:00"
+  },
+  {
+   "week": 15,
+   "away": "MIA",
+   "home": "GB",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "spread_home": -13.5,
+   "pick": "MIA",
+   "confidence": 3,
+   "reason": "At 13.5 with a 42.5 total, gusty wind and a depleted Packers defensive front and secondary, a mediocre +2 Green Bay team struggles to win by two touchdowns; Willis returns.",
+   "flags": [
+    "key_injuries",
+    "weather",
+    "line_moved",
+    "public_side"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/breaking-down-packers-final-injury-214036772.html",
+    "https://sports.yahoo.com/nfl/articles/5-things-know-packers-first-144652687.html",
+    "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+    "https://www.miamidolphins.com/news/injury-report-week-15-dolphins-at-packers",
+    "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:20:17.058169+00:00"
+  },
+  {
+   "week": 15,
+   "away": "JAX",
+   "home": "HOU",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "spread_home": -4.5,
+   "pick": "JAX",
+   "confidence": 2,
+   "reason": "The line swung about 7.5 points for Lawrence's absence, which is too much. Jacksonville's elite defense and a low total make +4.5 worth taking against a Houston team that's 1-4 ATS lately.",
+   "flags": [
+    "qb_out",
+    "line_moved",
+    "key_number",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/texans-final-injury-report-facing-195700292.html",
+    "https://athlonsports.com/nfl/texans-final-injury-report-before-facing-the-jaguars-in-week-15",
+    "https://sports.yahoo.com/nfl/articles/final-texans-injury-report-play-000134044.html",
+    "https://athlonsports.com/nfl/texans-week-15-injury-report-for-thursday-jaguars",
+    "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:20:37.223200+00:00"
+  },
+  {
+   "week": 15,
+   "away": "CLE",
+   "home": "NYG",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "spread_home": -2.5,
+   "pick": "CLE",
+   "confidence": 2,
+   "reason": "Giants' interior line is missing center Hudson and RG Mauigoa against Cleveland's 39-sack pass rush, and the Giants defense has struggled; it's a close game decided late.",
+   "flags": [
+    "key_injuries",
+    "public_side",
+    "key_number",
+    "line_moved"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/browns-giants-injury-report-final-211754350.html",
+    "https://sports.yahoo.com/nfl/articles/browns-vs-giants-week-15-224857615.html",
+    "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+    "https://www.si.com/nfl/giants/onsi/giants-offense-vs-browns-defense-week-15-scouting-report-01ma78z8qnp4",
+    "https://www.giants.com/news/injury-report-statuses-for-giants-vs-browns-week-15-metlife-stadium"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:21:03.084312+00:00"
+  },
+  {
+   "week": 15,
+   "away": "BAL",
+   "home": "PIT",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "spread_home": -2.5,
+   "pick": "PIT",
+   "confidence": 2,
+   "reason": "With Lamar Jackson out, 4-9 Baltimore has a backup QB and a weakened defense (Hendrickson on IR, two CBs out), and Pittsburgh is 6-0 at home. FPI projects PIT by about 4.6.",
+   "flags": [
+    "qb_out",
+    "key_injuries",
+    "line_moved",
+    "public_side",
+    "rest_or_travel"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/steelers-vs-ravens-week-15-012631646.html",
+    "https://sports.yahoo.com/nfl/articles/steelers-vs-ravens-week-15-204525046.html",
+    "https://www.steelers.com/news/week-15-injury-report-ravens",
+    "https://steelersdepot.com/2026/12/ravens-week-15-friday-injury-report-three-key-defenders-ruled-out/",
+    "https://steelersdepot.com/2026/12/ravens-week-15-wednesday-injury-report-zay-flowers-limited-five-others-dnp/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:21:35.968499+00:00"
+  },
+  {
+   "week": 15,
+   "away": "NO",
+   "home": "TB",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "spread_home": -6.5,
+   "pick": "NO",
+   "confidence": 2,
+   "reason": "Tampa Bay at 5-8 has struggled when favored and is missing Winfield and Irving, so 6.5 is a lot to lay in a divisional game, even with Rattler starting for New Orleans.",
+   "flags": [
+    "qb_out",
+    "key_injuries",
+    "line_moved",
+    "key_number"
+   ],
+   "sources": [
+    "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
+    "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-wednesday",
+    "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday",
+    "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-friday",
+    "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-17-anzalone-winfield-jr-and-godwin-jr-among-non-participants"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:22:00.972414+00:00"
+  },
+  {
+   "week": 15,
+   "away": "IND",
+   "home": "TEN",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "spread_home": 1.5,
+   "pick": "IND",
+   "confidence": 2,
+   "reason": "The line swung 4 points toward Indy even though tickets were split. Tennessee has three offensive linemen questionable, and Richardson's improved Colts offense needs only a two-point win.",
+   "flags": [
+    "line_moved",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/colts-vs-titans-week-15-112802002.html",
+    "https://sports.yahoo.com/nfl/articles/colts-bad-news-injury-report-002312787.html",
+    "https://sports.yahoo.com/nfl/articles/colts-vs-titans-week-15-103800327.html",
+    "https://www.tennesseetitans.com/news/week-15-injury-report-titans-vs-colts",
+    "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:22:26.096351+00:00"
+  },
+  {
+   "week": 15,
+   "away": "ATL",
+   "home": "WAS",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "spread_home": -5.5,
+   "pick": "ATL",
+   "confidence": 2,
+   "reason": "Washington's passing offense is sputtering (one TD pass in four games), and the total is low at 41.5. The line has dipped toward Atlanta despite 73% public money on Washington.",
+   "flags": [
+    "qb_out",
+    "line_moved",
+    "public_side"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/falcons-commanders-final-injury-report-184616048.html",
+    "https://sports.yahoo.com/nfl/articles/falcons-commanders-injury-report-latest-213817456.html",
+    "https://www.commanders.com/news/commanders-vs-falcons-week-15-injury-report-2026",
+    "https://sports.yahoo.com/nfl/articles/falcons-vs-commanders-odds-watch-123001961.html",
+    "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:22:49.213131+00:00"
+  },
+  {
+   "week": 15,
+   "away": "NYJ",
+   "home": "ARI",
+   "kickoff": "2026-12-20T16:05:00-05:00",
+   "spread_home": 4.5,
+   "pick": "ARI",
+   "confidence": 2,
+   "reason": "Laying 4.5 on the road with a 4-9 Jets team is too much against Arizona coming off a bye, with Slovis in form and RB Love possibly returning.",
+   "flags": [
+    "rest_or_travel",
+    "line_moved",
+    "key_injuries"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/cardinals-jets-big-upgrades-thursday-232022642.html",
+    "https://www.azcardinals.com/news/injury-report-week-15-vs-jets",
+    "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-thursday-12-17-2026",
+    "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-friday-12-18-2026",
+    "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-wednesday-12-16-2026"
+   ],
+   "model": "claude-opus-5-5",
+   "logged_at": "2026-12-20T09:23:11.638784+00:00"
   }
  ]
 }
