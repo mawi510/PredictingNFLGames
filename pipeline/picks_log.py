@@ -7,7 +7,7 @@ rewrite what was published. Git history of the log file is the proof of when
 each pick was made.
 
 A game is logged only if it is in the data file's latest week, is not in the
-log yet, and has not been played. A late run therefore cannot add a pick for
+log yet, and has not kicked off. A late run therefore cannot add a pick for
 a game that already kicked off.
 
 Usage:
@@ -92,15 +92,14 @@ def main() -> None:
     log = load_log(season)
     logged = {(p["week"], p["away"], p["home"]) for p in log["picks"]}
     sched = load_schedule([season])
-    played = {
-        (int(r.week), r.team) for r in sched.dropna(subset=["margin"]).itertuples() if r.is_home == 1
-    }
+    now = pd.Timestamp.now("UTC")
+    started = sched[pd.to_datetime(sched["kickoff"], utc=True) <= now]
+    started = {(int(r.week), r.team) for r in started.itertuples() if r.is_home == 1}
     rows = attach_matchup_features(df[(df["season"] == season) & (df["week"] == week)])
-    now = pd.Timestamp.now("UTC").isoformat()
     new = [
-        {**p, "logged_at": now}
+        {**p, "logged_at": now.isoformat()}
         for p in week_picks(rows, bundle)
-        if (p["week"], p["away"], p["home"]) not in logged and (p["week"], p["home"]) not in played
+        if (p["week"], p["away"], p["home"]) not in logged and (p["week"], p["home"]) not in started
     ]
     if not new:
         print(f"Week {week}: nothing new to log ({len(logged)} picks already in the log).")

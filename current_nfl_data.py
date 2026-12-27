@@ -535,7 +535,8 @@ weekly_agg = weekly_agg.drop('players_injured', axis=1)
 #Data source is outdated so the creator provided a workaround
 
 url = "https://github.com/nflverse/nflverse-data/releases/download/espn_data/qbr_week_level.parquet"
-qbr = pd.read_parquet(url).loc[lambda x: x.season == current_year].reset_index(drop=True)
+qbr = pd.read_parquet(url).loc[lambda x: (x.season == current_year) & x.qualified].reset_index(drop=True)
+#Qualified QBs only: the model was trained on those, and the file now lists backups too
 
 #Changing raiders to LV
 #Also in this table, LA rams are LAR, but in other tables they're just LA
@@ -558,7 +559,9 @@ qbr.loc[qbr['opp_abb'] == 'WSH', 'opp_abb'] = 'WAS'
 qbr['share_of_plays'] = qbr['qb_plays'] / qbr.groupby(['season', 'team', 'game_week'])['qb_plays'].transform('sum')
 
 
-for i in qbr.iloc[:,9:19].columns:
+#Named, not by position: nflverse adds columns to this file
+for i in ['qbr_total', 'pts_added', 'qb_plays', 'epa_total', 'pass', 'run',
+          'exp_sack', 'penalty', 'qbr_raw', 'sack']:
     col_name = f'{i}_adj'
     qbr[col_name] = qbr[i] * qbr['share_of_plays']
 
@@ -740,7 +743,11 @@ info = import_schedules(years)
 info = info[info['game_type'] == 'REG'].reset_index(drop=True)
 
 #Let's reduce this to only the games that have been played or are coming this week
-info = info[info['week'] <= weekly_agg['week'].max() + 1].reset_index(drop=True)
+#This week = the week of the next game, so a run after Thursday's game stays on it
+today = pd.Timestamp.now('America/New_York').strftime('%Y-%m-%d')
+next_week = info.loc[info['gameday'] >= today, 'week'].min()
+if pd.notna(next_week):
+    info = info[info['week'] <= next_week].reset_index(drop=True)
 
 #Lets see some of the odds info
 
