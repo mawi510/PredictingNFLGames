@@ -1771,6 +1771,116 @@
    "p_pick": 0.5168,
    "model_version": "margin-v3.2026.11",
    "logged_at": "2026-12-10T03:58:07.296921+00:00"
+  },
+  {
+   "week": 16,
+   "away": "TB",
+   "home": "ATL",
+   "spread_home": 3.5,
+   "margin_home": -1.36,
+   "pick": "ATL",
+   "p_pick": 0.5125,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "CLE",
+   "home": "BAL",
+   "spread_home": -3.0,
+   "margin_home": -1.14,
+   "pick": "CLE",
+   "p_pick": 0.5242,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "JAX",
+   "home": "DAL",
+   "spread_home": 3.0,
+   "margin_home": -3.85,
+   "pick": "JAX",
+   "p_pick": 0.505,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "NYG",
+   "home": "DET",
+   "spread_home": -6.0,
+   "margin_home": 7.44,
+   "pick": "DET",
+   "p_pick": 0.5084,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "SF",
+   "home": "KC",
+   "spread_home": 3.0,
+   "margin_home": -1.58,
+   "pick": "KC",
+   "p_pick": 0.5083,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "TEN",
+   "home": "LV",
+   "spread_home": -3.0,
+   "margin_home": 1.49,
+   "pick": "TEN",
+   "p_pick": 0.5088,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "LAC",
+   "home": "MIA",
+   "spread_home": 4.5,
+   "margin_home": -3.48,
+   "pick": "MIA",
+   "p_pick": 0.506,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "ARI",
+   "home": "NO",
+   "spread_home": -7.0,
+   "margin_home": 4.05,
+   "pick": "ARI",
+   "p_pick": 0.5172,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "NE",
+   "home": "NYJ",
+   "spread_home": -2.5,
+   "margin_home": 2.68,
+   "pick": "NYJ",
+   "p_pick": 0.5011,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 16,
+   "away": "CAR",
+   "home": "PIT",
+   "spread_home": 2.5,
+   "margin_home": 0.15,
+   "pick": "PIT",
+   "p_pick": 0.5155,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-27T13:22:31.682189+00:00"
   }
  ]
 }
