@@ -30,7 +30,6 @@ from pathlib import Path
 import pandas as pd
 
 from pipeline.margin_model import DEFAULT_BUNDLE_PATH, load_bundle, load_schedule
-from pipeline.analyst import load_analyst_log
 from pipeline.picks_log import MIN_WEEK, load_log
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -69,7 +68,7 @@ def build_track_record() -> dict:
         for r in sched[sched["is_home"] == 1].itertuples()
     }
 
-    games = _grade_log(log, finals, ("p_pick", "model_version"))
+    games = _grade_log(log, finals)
     decided = [g for g in games if g["result"] != "push"]
 
     # Week-by-week cumulative curve for the equity chart on the site.
@@ -117,12 +116,11 @@ def build_track_record() -> dict:
         # The current week's logged picks, played or not, so the slate shows
         # exactly what was published even after a data refresh or model change.
         "logged": [p for p in log if p["week"] == latest_week],
-        "analyst": _analyst_section(latest_season, latest_week, finals, games),
     }
 
 
-def _grade_log(log: list[dict], finals: dict, keep: tuple[str, ...]) -> list[dict]:
-    """Grade each played pick at its own logged line. `keep` names extra entry fields to carry."""
+def _grade_log(log: list[dict], finals: dict) -> list[dict]:
+    """Grade each played pick at its own logged line."""
     games = []  # every graded game with its final score
     for p in sorted(log, key=lambda p: (p["week"], p["home"])):
         final = finals.get((p["week"], p["home"]))
@@ -140,7 +138,7 @@ def _grade_log(log: list[dict], finals: dict, keep: tuple[str, ...]) -> list[dic
             "week": p["week"], "away": p["away"], "home": p["home"],
             "away_score": away_score, "home_score": home_score,
             "spread_home": p["spread_home"], "pick": p["pick"],
-            **{k: p[k] for k in keep},
+            "p_pick": p["p_pick"], "model_version": p["model_version"],
             "result": result, "units": round(units, 3),
         })
     return games
@@ -158,28 +156,6 @@ def _summary(games: list[dict]) -> dict:
         "win_pct": round(wins / len(decided), 4) if decided else 0.0,
         "total_units": total_units,
         "roi": round(total_units / len(decided), 4) if decided else 0.0,
-    }
-
-
-def _analyst_section(season: int, latest_week: int, finals: dict, model_games: list[dict]) -> dict | None:
-    """Claude's research picks (pipeline/analyst.py), graded the same way, plus the
-    model's record on the same games so the two compare on equal terms."""
-    log = load_analyst_log(season)["picks"]
-    if not log:
-        return None
-    games = _grade_log(log, finals, ("confidence", "reason", "flags"))
-    graded = {(g["week"], g["away"], g["home"]) for g in games}
-    return {
-        "from_week": min(p["week"] for p in log),
-        "record": _summary(games),
-        "model_same_games": _summary(
-            [g for g in model_games if (g["week"], g["away"], g["home"]) in graded]),
-        "by_confidence": [
-            {"confidence": c, **_summary([g for g in games if g["confidence"] == c])}
-            for c in sorted({g["confidence"] for g in games})
-        ],
-        "games": games,
-        "logged": [p for p in log if p["week"] == latest_week],
     }
 
 

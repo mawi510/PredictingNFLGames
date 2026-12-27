@@ -8,12 +8,18 @@ name: Weekly NFL Data + Backtest
 # spreads update but before kickoff. (Old cron was "0 4 * * 4" = late Wed ET.)
 on:
   workflow_dispatch:
-  # GitHub starts this 5 to 9 hours late, still well before Thursday's game.
+  # GitHub has started this 5 to 27 hours late, so a second run on Thursday
+  # (06:00 UTC) covers a late or failed Wednesday. Logged picks never change.
   schedule:
     - cron: "0 13 * * 3"
+    - cron: "0 6 * * 4"
 
 permissions:
   contents: write
+
+# Two runs at once could both push the picks log.
+concurrency:
+  group: weekly-data
 
 jobs:
   refresh:
@@ -39,6 +45,7 @@ jobs:
       # is played; don't let a failed fresh pull block the rest — downstream steps
       # then run against the committed CSV snapshot.
       - name: Refresh current-season data
+        id: refresh
         continue-on-error: true
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
@@ -86,3 +93,11 @@ jobs:
           git add pipeline/picks_log
           git commit -m "Weekly data refresh" || echo "No changes to commit"
           git push
+
+      # continue-on-error above hides a failed refresh; without this the job
+      # looks green while the site stays on last week and logs no picks.
+      - name: Fail if the data refresh failed
+        if: ${{ !cancelled() && steps.refresh.outcome == 'failure' }}
+        run: |
+          echo "::error::current_nfl_data.py failed: no new week, no new picks."
+          exit 1
