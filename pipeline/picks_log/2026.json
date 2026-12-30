@@ -1881,6 +1881,182 @@
    "p_pick": 0.5155,
    "model_version": "margin-v3.2026.11",
    "logged_at": "2026-12-27T13:22:31.682189+00:00"
+  },
+  {
+   "week": 17,
+   "away": "LV",
+   "home": "ARI",
+   "spread_home": 5.5,
+   "margin_home": -4.05,
+   "pick": "ARI",
+   "p_pick": 0.5084,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "NO",
+   "home": "ATL",
+   "spread_home": 2.5,
+   "margin_home": 1.3,
+   "pick": "ATL",
+   "p_pick": 0.5222,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "SEA",
+   "home": "CAR",
+   "spread_home": 3.5,
+   "margin_home": -4.25,
+   "pick": "SEA",
+   "p_pick": 0.5044,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "DET",
+   "home": "CHI",
+   "spread_home": -5.5,
+   "margin_home": 0.9,
+   "pick": "DET",
+   "p_pick": 0.5268,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "BAL",
+   "home": "CIN",
+   "spread_home": -11.5,
+   "margin_home": 9.51,
+   "pick": "BAL",
+   "p_pick": 0.5116,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "IND",
+   "home": "CLE",
+   "spread_home": -6.0,
+   "margin_home": 4.27,
+   "pick": "IND",
+   "p_pick": 0.5101,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "NYG",
+   "home": "DAL",
+   "spread_home": -3.0,
+   "margin_home": 2.31,
+   "pick": "NYG",
+   "p_pick": 0.504,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "HOU",
+   "home": "GB",
+   "spread_home": -3.5,
+   "margin_home": 2.38,
+   "pick": "HOU",
+   "p_pick": 0.5066,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "WAS",
+   "home": "JAX",
+   "spread_home": -6.5,
+   "margin_home": 7.07,
+   "pick": "JAX",
+   "p_pick": 0.5033,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "KC",
+   "home": "LAC",
+   "spread_home": 7.5,
+   "margin_home": -4.11,
+   "pick": "LAC",
+   "p_pick": 0.5198,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "BUF",
+   "home": "MIA",
+   "spread_home": 15.5,
+   "margin_home": -8.57,
+   "pick": "MIA",
+   "p_pick": 0.5404,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "DEN",
+   "home": "NE",
+   "spread_home": 2.5,
+   "margin_home": -5.72,
+   "pick": "DEN",
+   "p_pick": 0.5188,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "MIN",
+   "home": "NYJ",
+   "spread_home": 4.5,
+   "margin_home": 2.48,
+   "pick": "NYJ",
+   "p_pick": 0.5407,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "PHI",
+   "home": "SF",
+   "spread_home": -16.5,
+   "margin_home": 7.74,
+   "pick": "PHI",
+   "p_pick": 0.551,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "LA",
+   "home": "TB",
+   "spread_home": 3.5,
+   "margin_home": -3.24,
+   "pick": "TB",
+   "p_pick": 0.5015,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
+  },
+  {
+   "week": 17,
+   "away": "PIT",
+   "home": "TEN",
+   "spread_home": 2.5,
+   "margin_home": -2.09,
+   "pick": "TEN",
+   "p_pick": 0.5024,
+   "model_version": "margin-v3.2026.11",
+   "logged_at": "2026-12-30T23:16:32.974905+00:00"
   }
  ]
 }
